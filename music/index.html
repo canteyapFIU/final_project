@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<!-- Author: Aidan Cantey
+	 Assignment: About Me website Music page
+	 Date: 11/30/26-->
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Aidan's Page | Music</title>
+	<link rel="icon" type="image/png" href="../images/mini moon.gif">
+	<link rel="stylesheet" href="../styles/main.css">
+	<link rel="stylesheet" href="../styles/menu.css">
+</head>
+
+<body>
+	<!--Header Content-->
+	<header>
+		<img class="header-img" src="../images/earth.gif" alt="Spinning Earth gif">
+		<div class="title-box">
+			<h2>Aidan's Info Page</h2>
+			<h3>Music, Hobbies, Pets, and More</h3>
+		</div>
+		<img class="header-img" src="../images/earth.gif" alt="Spinning Earth gif">
+	</header>
+
+	<div class="page-layout">
+
+		<!--Menu Navigation Content-->
+		<nav class="site-menu" aria-label="Navigation Bar">
+			<input type="checkbox" id="menu-toggle" class="menu-toggle">
+			<label for="menu-toggle" class="menu-button">Menu &#9776;</label>
+
+			<ul class="menu">
+				<li>
+					<a href="../index.html">Home</a>
+				</li>
+				<li class="current">
+					<a href="../music/index.html" aria-current="page">Music</a>
+				</li>
+				<li class="has-submenu">
+					<a href="../hobbies/index.html">Hobbies</a>
+					<ul class="submenu">
+						<li><a href="../hobbies/hiking/index.html">Hiking</a></li>
+						<li><a href="../hobbies/gaming/index.html">Gaming</a></li>
+						<li><a href="../hobbies/astronomy/index.html">Astronomy</a></li>
+					</ul>
+				</li>
+				<li class="has-submenu">
+					<a href="../pets/index.html">Pets</a>
+					<ul class="submenu">
+						<li><a href="../pets/dogs/index.html">Dogs</a></li>
+						<li><a href="../pets/cats/index.html">Cats</a></li>
+						<li><a href="../pets/other/index.html">Other</a></li>
+					</ul>
+				</li>
+			</ul>
+		</nav>
+
+		<!--Main Content-->
+		<main>
+			<section class="panel">
+				<h1>Music I Like</h1>
+				<p>Music is a very big aspect of my life! I know it can sometimes be a controversial statement, but I truly listen to everything. Music is an incredible vessle to share emotions, and in most songs you can hear and feel that, getting lost in the rhythm. </p>
+				<p>Some of the basic genres im consistently into are EDM, Rap, and Metal, but lately ive been on a huge Shoegaze kick, listening to early 2000's bands like Incert Coin, Sundazer, Loathe, Lysithea, and more. Below are some albums i've been listening to lately.</p>
+				<p>Another aspect of music that I love is that it transcends the language barrier, you dont always have to understand the lyrics to vibe with a song. A few months ago I was listening to an artist called Ros Sereysothea,
+					 a Cambodian singer who sung for her countries freedom in the 60's and 70's. Her songs are full of jazzy, soulful, psychadelic rhythms that take you right to Southeast Asia. </p>
+			</section>
+
+			<section class="features">
+				<div class="feature">
+					<div class="text">
+						<h2>TOOL - AEnima</h2>
+						<p>At first I wasn't sure if I was into TOOL, as sometimes you may not be into the progressive structure of their songs, but when you're in the right mood for it the build up can pay off so well.</p>
+						<p>I think my favorite TOOL song as of now is H. off of this album. The raw repetitive chords and somewhat psychadelic strings throughout the song set it up perfectly for the raw, emotional pay off towards the middle. </p>
+					</div>
+					<figure>
+						<img src="../images/Aenima.jpg" alt="Album cover of Tool's AEnima album">
+						<audio controls preload="none" src="../images/TOOL - H. (Official Audio).mp3"></audio>
+					</figure>
+
+				</div>
+
+				<div class="feature flip">
+					<div class="text">
+						<h2>Burial - Untrue</h2>
+						<p>Burial has a rich history in his music, often named the pioneer of original UK dubstep, with roots to jungle and drum and bass tunes. Burial's beats all tend to have dark, hypnotic melodies, paired with wonderfully edited vocal samples that perfectly put you in a chill vibe.</p>
+						<p>Although a basic pick I suppose, my favorite Burial track is Archangle, off this album. I think it perfectly captures Burials hypnotic, dark sound, while showcasing his UK dubstep beatmaking skills, it's the perfect song to vibe too.</p>
+					</div>
+					<figure>
+						<img src="../images/BurialUntrue.jpg" alt="Album cover of Burial's Untrue album">
+						<audio controls preload="none" src="../images/Burial, Archangel.mp3"></audio>
+					</figure>
+				</div>
+
+				<div class="feature">
+					<div class="text">
+						<h2>Heading 3</h2>
+						<p>Sade has been iconic in the classic jazz/R&B scene for decades, with smooth, buttery vocals and groovy melodies. Her "stylishly seductive" songs are particularly attractive to me, and I can feel myself getting lost in the vocals and beats each time I listen.</p>
+						<p>It's so hard to pick a Sade favorite, but right now I think it would be Cherish the Day. I love how her tone fluctuates throughout the song, with the rhythms matching that tone switch to match the vibe. One of my favorite parts of the song is the conclusion, a funky, smooth guitar tune that closes out the vibe of the song, and takes you back to the 90's.</p>
+					</div>
+					<figure>
+						<img src="../images/SadeCover.jpg" alt="Album cover of Sade's The Best of Sade album">
+						<audio controls preload="none" src="../images/Cherish the Day.mp3"></audio>
+					</figure>
+				</div>
+			</section>
+
+			<section class="panel" id="feedback">
+				<h2>Suggest a song:</h2>
+				<p>Have a song I should hear? Send it to me!</p>
+				<form class="song-form" action="mailto:acant072@fiu.edu" method="post" enctype="text/plain">
+					<label for="visitor-name">Your name</label>
+					<input type="text" id="visitor-name" name="name" required>
+
+					<label for="song-title">Song title</label>
+					<input type="text" id="song-title" name="song title" required>
+
+					<label for="song-artist">Artist</label>
+					<input type="text" id="song-artist" name="artist" required>
+
+					<label for="song-reason">Why do you like it? (optional)</label>
+					<textarea id="song-reason" name="reason" rows="4"></textarea>
+
+					<button type="submit">Submit song</button>
+				</form>
+			</section>
+		</main>
+
+		<!--Sidebar-->
+		<aside class="quick-links">
+			<h2>Quick links</h2>
+			<ul>
+				<li><a href="../music/index.html" aria-current="page">Music</a></li>
+				<li><a href="../hobbies/hiking/index.html">Hiking</a></li>
+				<li><a href="../hobbies/gaming/index.html">Gaming</a></li>
+				<li><a href="../hobbies/astronomy/index.html">Astronomy</a></li>
+				<li><a href="../pets/dogs/index.html">Dogs</a></li>
+				<li><a href="../pets/cats/index.html">Cats</a></li>
+				<li><a href="../pets/other/index.html">Other Pets</a></li>
+			</ul>
+		</aside>
+
+	</div>
+
+	<!--Footer-->
+	<footer>
+		<p>&copy; 2026 Aidan Cantey</p>
+	</footer>
+
+</body>
+</html>

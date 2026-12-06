@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<!-- Author: Aidan Cantey
+	 Assignment: About Me website Home page
+	 Date: 11/30/26 -->
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Aidan's Info Page</title>
+	<link rel="icon" type="image/png" href="images/mini moon.gif">
+	<link rel="stylesheet" href="styles/main.css">
+	<link rel="stylesheet" href="styles/menu.css">
+</head>
+
+<body>
+	<!--Header Content-->
+	<header>
+		<img class="header-img" src="images/earth.gif" alt="Spinning Earth gif">
+		<div class="title-box">
+			<h2>Aidan's Info Page</h2>
+			<h3>Music, Hobbies, Pets, and More</h3>
+		</div>
+		<img class="header-img" src="images/earth.gif" alt="Spinning Earth gif">
+	</header>
+
+	<div class="page-layout">
+
+		<!--Menu Navigation Content-->
+		<nav class="site-menu" aria-label="Navigation Bar">
+			<input type="checkbox" id="menu-toggle" class="menu-toggle">
+			<label for="menu-toggle" class="menu-button">Menu &#9776;</label>
+
+			<ul class="menu">
+				<li class="current">
+					<a href="index.html" aria-current="page">Home</a>
+				</li>
+				<li>
+					<a href="music/index.html">Music</a>
+				</li>
+				<li class="has-submenu">
+					<a href="hobbies/index.html">Hobbies</a>
+					<ul class="submenu">
+						<li><a href="hobbies/hiking/index.html">Hiking</a></li>
+						<li><a href="hobbies/gaming/index.html">Gaming</a></li>
+						<li><a href="hobbies/astronomy/index.html">Astronomy</a></li>
+					</ul>
+				</li>
+				<li class="has-submenu">
+					<a href="pets/index.html">Pets</a>
+					<ul class="submenu">
+						<li><a href="pets/dogs/index.html">Dogs</a></li>
+						<li><a href="pets/cats/index.html">Cats</a></li>
+						<li><a href="pets/other/index.html">Other</a></li>
+					</ul>
+				</li>
+			</ul>
+		</nav>
+
+		<!--Main Content-->
+		<main>
+			<section class="panel">
+				<h1>Welcome to my page!</h1>
+				<p>Hi there, I'm Aidan. I'm currently in my junior year here at FIU, studying Information Technology. I've always had an interest in technology throughout my childhood, so a technology related degree seemed perfect to me.
+					 I orginally envisioned getting my degree in cybersecurity, but as i've grown, a broader range of technological disciplines has interested me more, most recently that interest has been Networking. </p>
+
+				<p>I absolutely love the aesthetic, and design principles of the "old" internet, so working on this assignment, and learning about html and css as a whole, has been super enlightening this semester! Sometimes I like to browse 
+					sites such as Neocities, where people host amateur websites similar to this one, and they've always just deeply fascinated me. The ammount of soul and personality they have compared to modern sites is staggering to me, even old
+					versions of modern name brand companies are super cool, and much more performance friendly too!
+				</p>
+			</section>
+
+			<section class="panel">
+				<h2>About this site</h2>
+				<p>I have a lot of interests in life, but for now this site will just be a highlight of a few of them! Use the navigation menu on the left to look around.</p>
+			</section>
+		</main>
+
+	</div>
+
+	<!--Footer-->
+	<footer>
+		<p>Feedback? <a href="mailto:acant072@fiu.edu?subject=Website%20feedback">Email me your thoughts</a></p>
+		<p>&copy; 2026 Aidan Cantey</p>
+	</footer>
+
+</body>
+</html>

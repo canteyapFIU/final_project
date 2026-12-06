@@ -1,0 +1,113 @@
+/* Author: Aidan Cantey
+   Assignment: CSS for About Me navigation menu (left side) 
+   date: 11.30.26*/
+
+.site-menu {
+	position: relative;
+	z-index: 10;
+}
+
+.site-menu ul {
+	list-style: none;
+	margin: 0;
+	padding: 0;
+}
+
+/* Hide checkbox */
+.menu-toggle {
+	position: absolute;
+	opacity: 0;
+}
+
+/* Menu button for small screens */
+.menu-button {
+	display: block;
+	padding: 0.7em 1em;
+	color: lime;
+	background-color: black;
+	border: 2px solid lightsteelblue;
+	cursor: pointer;
+}
+
+.site-menu .menu {
+	display: none;
+	position: absolute;
+	top: 100%;
+	left: 0;
+	width: max-content;
+}
+
+.menu-toggle:checked ~ .menu {
+	display: flex;
+	flex-direction: column;
+}
+
+.site-menu .menu > li { position: relative; }
+
+/* Links */
+.site-menu a:link,
+.site-menu a:visited {
+	display: block;
+	padding: 0.7em 1em;
+	color: lime;
+	background-color: black;
+	border: 2px solid midnightblue;
+	margin-top: -2px;
+	text-decoration: none;
+}
+
+/* Right triangle marks items with a submenu */
+.site-menu .has-submenu > a::after {
+	content: " \25B6";
+	font-size: small;
+}
+
+/* Submenu open to right */
+.site-menu .submenu {
+	display: none;
+	position: absolute;
+	top: 0;
+	left: 100%;
+	min-width: 100%;
+}
+
+.site-menu .submenu a {
+	white-space: nowrap;
+	border-color: midnightblue;
+}
+
+.site-menu li:hover > .submenu,
+.site-menu li:focus-within > .submenu {
+	display: block;
+}
+
+/* Current page */
+.site-menu .current > a,
+.site-menu a[aria-current="page"] {
+	color: darkblue;
+	font-weight: bold;
+}
+
+/* Hover and focus */
+.site-menu a:hover,
+.site-menu a:focus {
+	background-color: lawngreen;
+	color: #040b10;
+}
+
+.site-menu .current > a:hover,
+.site-menu .current > a:focus { color: #040b10; }
+
+/* Medium screens: 800px and wider */
+@media only screen and (min-width: 800px) {
+
+	.menu-button { display: none; }
+
+	.site-menu .menu,
+	.menu-toggle:checked ~ .menu {
+		display: flex;
+		flex-direction: column;
+		position: static;
+		width: 100%;
+	}
+}

@@ -1,0 +1,238 @@
+/* Author: Aidan Cantey
+   Assignment: Main CSS for About Me website 
+   date: 11/30/26 */
+
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+
+/* Page background */
+html {
+	background-color: #05051a;
+	background-image: url("../images/bg7.gif");
+	background-image: repeat;
+}
+
+body {
+	font-family: Courier, 'Courier New', monospace;
+	color: #c9cdd6	;
+	width: 100%;
+	max-width: 1100px;
+	margin: 0 auto;
+	background-color: #040b10;
+	border: 2px solid midnightblue;
+}
+
+/* Header: small image, title box, small image */
+header {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 8em;
+	padding: 1em 10%;
+	background-color: black;
+	border-bottom: 2px solid midnightblue;
+}
+
+.header-img {
+	flex: 0 0 auto;
+	width: 64px;
+	height: 64px;
+}
+
+.title-box {
+	flex: 1;
+	text-align: center;
+	padding: 3em 3em;
+	border: 2px solid black;
+	font-family: Courier, 'Courier New', monospace;
+}
+
+.title-box h2 {
+	font-family: Courier, 'Courier New', monospace;
+	font-size: 1.8em;
+	color: lightsteelblue;
+}
+
+.title-box h3 {
+	font-family: Courier, 'Courier New', monospace;
+	font-size: 0.9em;
+	font-weight: normal;
+	color: #c9cdd6	
+}
+
+/* Page layout: menu, main, sidebar */
+.page-layout {
+	display: grid;
+	grid-template-columns: 1fr;
+	grid-template-areas:
+		"nav"
+		"main"
+		"side";
+}
+
+.site-menu { grid-area: nav; }
+main { grid-area: main; }
+.quick-links { grid-area: side; }
+
+main {
+	min-width: 0;
+	padding: 1em 4%;
+	line-height: 1.4;
+	min-height: 30em;
+}
+
+/* Bordered content boxes */
+.panel {
+	border: 2px solid midnightblue;
+	background-color: black;
+	padding: 0.8em 1em;
+	margin-bottom: 1.2em;
+}
+
+h1, h2 {
+	font-family: Courier, 'Courier New', monospace;
+	color: lightsteelblue;
+}
+
+h1 { font-size: 1.8em; margin-bottom: 0.3em; }
+h2 { font-size: 1.3em; margin-bottom: 0.3em; }
+
+p { margin-bottom: 0.8em; }
+
+/* Main content alternating text and image rows */
+.features {
+	border: 2px solid midnightblue;
+	background-color: black;
+	padding: 1em;
+	margin-bottom: 1.2em;
+}
+
+.feature {
+	display: flex;
+	flex-direction: column;
+	gap: 1em;
+	margin-bottom: 1.2em;
+}
+
+.feature:last-child { margin-bottom: 0; }
+
+.feature figure {
+	flex: 0 0 auto; 
+	width: 14em;
+	max-width: 100%;
+}
+
+.feature img {
+	max-width: 100%; 
+}
+
+.feature audio {
+	display: block;
+	width: 100%;
+	margin-top: 0.5em;
+}
+
+.feature .text { flex: 1; }
+
+/* Sidebar quick links */
+.quick-links { padding: 1em 4%; }
+
+.quick-links ul {
+	list-style: none;
+	border: 2px solid midnightblue;
+	background-color: black;
+	padding: 0.5em 0.8em;
+}
+
+.quick-links li { padding: 0.2em 0; }
+
+/* Song suggestion form */
+.song-form {
+	display: grid;
+	grid-template-columns: 1fr;
+	gap: 0.3em;
+}
+
+.song-form label { margin-top: 0.4em; }
+
+.song-form input,
+.song-form textarea {
+	width: 100%;
+	padding: 0.5em;
+	font: inherit;
+	color: #c9cdd6	;
+	background-color: #0c1a22;
+	border: 2px solid midnightblue;
+}
+
+.song-form button {
+	justify-self: start;
+	margin-top: 0.8em;
+	padding: 0.5em 1em;
+	font: inherit;
+	font-weight: bold;
+	color: #05051a;
+	background-color: #39ff14;
+	border: 2px solid midnightblue;
+	cursor: pointer;
+}
+
+.song-form button:hover,
+.song-form button:focus {
+	background-color: lightskyblue;
+	border-color: lightskyblue;
+}
+
+/* Quick Links */
+a:link { color: lime; }
+a:visited { color: lawngreen; }
+a:hover, a:focus { color: blue; }
+
+a:focus-visible,
+.menu-button:focus-visible,
+.song-form :focus-visible {
+	outline: 2px dashed #ffa500;
+	outline-offset: 2px;
+}
+
+img { max-width: 100%; height: auto; }
+
+/* Footer */
+footer {
+	font-size: 0.9em;
+	text-align: center;
+	border-top: 2px solid midnightblue;
+	padding: 1em;
+	background-color: black;
+}
+
+footer p { margin-bottom: 0.4em; }
+
+/* Medium screens: 800px and wider (menu on the left) */
+@media only screen and (min-width: 800px) {
+
+	body { width: 92%; }
+
+	.page-layout {
+		grid-template-columns: 13em 1fr;
+		grid-template-rows: auto 1fr;
+		grid-template-areas:
+			"nav main"
+			"side main";
+		column-gap: 0.5em;
+		padding: 1em;
+	}
+
+	main { padding: 0 1em; }
+
+	.quick-links {
+		align-self: start;
+		padding: 1.5em 0 0;
+	}
+
+	.feature { flex-direction: row; align-items: flex-start; }
+	.feature.flip { flex-direction: row-reverse; }
+}
